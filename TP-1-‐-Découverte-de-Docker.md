@@ -84,11 +84,15 @@ Avez-vous vu au point 1.1. d''où cette image provenait?
 
 - Qu'avez-vous observé au niveau des "ports" ?  Expliquez et illustrez votre réponse avec des screenshots. 
 
+* En lançant le service nginx, le port 80 du container s'ouvre.
+<img width="777" height="133" alt="image" src="https://github.com/user-attachments/assets/cd04250d-1186-4dd6-9780-cf153125bcee" />
 
 
 ## 3. Construire des images
 
 ### 3.1. Figer un container 
+
+<img width="829" height="133" alt="image" src="https://github.com/user-attachments/assets/0f90d425-b6f3-40f9-ad51-d24ae798e6a8" />
 
 
 ### 3.2. Créer une image sur base d'un Dockerfile
