@@ -18,42 +18,72 @@ Pouvez-vous expliquer avec vos mots ce qui s'est passé suite à l'exécution de
 
 
 Retrouvez les informations suivantes sur le container lancé précédemment : 
-1. Quel est son identifiant ? 715efaebfc21
-2. Quel est son nom ? jolly_mcclintock
-3. Quel est son état ? Exited (0) 5 minutes ago
-4. Quel est le nom de son image?  hello-world
-Avez-vous vu au point 1.1. d''où cette image provenait? https://hub.docker.com/
-5. Quelle commande le container a-t-il exécuté? /hello
-6. Si vous avez installer Docker Desktop, pouvez-vous retrouver ces mêmes informations dans l'interface graphique? Oui
+1. Quel est son identifiant ? 
+**715efaebfc21**
+2. Quel est son nom ? 
+**jolly_mcclintock**
+3. Quel est son état ? 
+**Exited (0) 5 minutes ago**
+4. Quel est le nom de son image?  
+**hello-world**
+Avez-vous vu au point 1.1. d''où cette image provenait? 
+**https://hub.docker.com/**
+5. Quelle commande le container a-t-il exécuté? 
+**/hello**
+6. Si vous avez installer Docker Desktop, pouvez-vous retrouver ces mêmes informations dans l'interface graphique? 
+**Oui**
 
 ### 1.3. Les images 
 
 1. Quelles informations voyez-vous?  Quel est le lien avec ce que vous avez observé auparavant? 
+* On peut voir toutes les images téléchargées. Ainsi que pour plusieurs informations comme l'usage du disque, leur id,... .
 2. Comparez l'output de cette commande avec la vue correspondante de l'interface graphique.  
+* Ils sont similaires
 3. Essayez de trouver la commande qui vous permettra de supprimer cette image.  C'est une bonne idée de ne pas conserver les images non utilisées sur votre système de fichiers : même avec la mutualisation de couches, elles prennent de l'espace sur le disque! 
+
+* docker image rm (ID ou Nom de l'image)
 
 ## 2. Utiliser un container
 
 ### 2.1. Interagir avec un container
 
 1. A quoi servent les options ```i``` et ```t```dans la commande ci-dessus? 
+* I : Interactive --> Permet d'envoyer des commandes au contenair. (Maintient l'entrée STDIN ouverte)
+
+* T : TTY --> Permet d'ouvrir un pseudo-shell
 2. Chaque container Docker est destiné à exécuter une commande unique.  Quelle est-elle dans ce cas-ci? 
+
+* Il exécute la commande **bash**
+
 3. Dans le container, quels sont les processus présents?  Et leurs PIDs? 
+
+* bash : PID --> A
+* ps : PID --> 9
+
 4. Avec quel utilisateur êtes-vous loggé? 
+
+* root
+
 5. Votre container a-t'il accès à Internet?  Qui est son résolveur? 
+
+* Oui mais il faut installer les packets IP. Avec inutile par exemple.
+* Son résolveur est le DNS interne de Docker.
 
 ### 2.2. Inspecter un container
 
 
 1. Chaque container dispose d'une interface réseau.  Quelle est l'adresse **IP** de l'interface de votre container? 
+
+* 172.17.0.2
+
 2.  Votre container a-t'il des **ports** ouverts?  
 
+* Aucun port n'est ouvert car aucun service n'est lancé (J'ai du installer netstat)
 
 ### 2.3. Faire tourner un service dans un container
 
-
-
 - Qu'avez-vous observé au niveau des "ports" ?  Expliquez et illustrez votre réponse avec des screenshots. 
+
 
 
 ## 3. Construire des images
