@@ -1,6 +1,6 @@
 
-Noms des auteurs :  ....................................
-Date de réalisation : ....................................
+Noms de l'auteur : Ly Grégory
+Date de réalisation : 08 février 2026
 
 
 ## 1. Premier container
@@ -9,16 +9,22 @@ Date de réalisation : ....................................
 
 Pouvez-vous expliquer avec vos mots ce qui s'est passé suite à l'exécution de cette commande? 
 
+1) Le client contacte le docker daemon.
+2) Le docker daemon télécharge l'image "hello-world" du Docker Hub.
+3) Le docker daemon crée le container qui utilise l'image qu'il vient de télécharger puis démarre l'exécutable qui affiche un output qui confirme que l'installation de docker fonctionne bien.
+4) Le docker daemon envoie l'output au client docker qui l'envoie au terminal
+
 ### 1.2.  Observer un container
 
 
 Retrouvez les informations suivantes sur le container lancé précédemment : 
-1. Quel est son identifiant ? 
-2. Quel est son nom ? 
-3. Quel est son état ? 
-4. Quel est le nom de son image?  Avez-vous vu au point 1.1. d''où cette image provenait?  
-5. Quelle commande le container a-t-il exécuté? 
-6. Si vous avez installer Docker Desktop, pouvez-vous retrouver ces mêmes informations dans l'interface graphique? 
+1. Quel est son identifiant ? 715efaebfc21
+2. Quel est son nom ? jolly_mcclintock
+3. Quel est son état ? Exited (0) 5 minutes ago
+4. Quel est le nom de son image?  hello-world
+Avez-vous vu au point 1.1. d''où cette image provenait? https://hub.docker.com/
+5. Quelle commande le container a-t-il exécuté? /hello
+6. Si vous avez installer Docker Desktop, pouvez-vous retrouver ces mêmes informations dans l'interface graphique? Oui
 
 ### 1.3. Les images 
 
