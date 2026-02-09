@@ -2,6 +2,8 @@
 Noms de l'auteur : Ly Grégory
 Date de réalisation : 08 février 2026
 
+Réalisation faite avec un IA générative pour trouver certaines commande ainsi que la façon de procéder pour certains exercices.
+
 
 ## 1. Premier container
 
@@ -104,6 +106,13 @@ Avez-vous vu au point 1.1. d''où cette image provenait?
 
 Documentez ici la réalisation des exercices, via des explications et des snapshots. 
 ### 4.1. Démarrer un serveur Web Apache
+
+1. Téléchargement + création du container Apache : 
+<img width="1171" height="226" alt="image" src="https://github.com/user-attachments/assets/4b1d8196-c1d2-4fb2-a4ef-b1b6a25c9715" />
+
+-d : detached --> permet de lancer en arrière plan
+
+-p 80:80 : mapping de port 
 
 
 ### 4.2. Lancer un résolveur Bind dans un container Docker
