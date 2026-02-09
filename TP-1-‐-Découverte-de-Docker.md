@@ -97,6 +97,8 @@ Avez-vous vu au point 1.1. d''où cette image provenait?
 
 ### 3.2. Créer une image sur base d'un Dockerfile
 
+* <img width="737" height="777" alt="image" src="https://github.com/user-attachments/assets/a6121ad4-ed61-4319-8b05-130d7d5d8d14" />
+
 
 ## Exercices récapitulatifs
 
