@@ -422,5 +422,54 @@ Non. Nous avons capturé le trafic, mais aucune alerte IDS n'a été observée.
 - **Protection :** SNMPv3 avec chiffrement.
 - **Limite :** ne protège pas contre les accès abusifs réalisés avec des identifiants légitimes.
 
+# Mission 3 :  Une version, une CVE, une preuve 
 
 
+### Identification de la vulnérabilité
+
+**Produit et version :** Apache HTTP Server 2.4.49 (Unix).
+
+**Vulnérabilité identifiée :** CVE-2021-41773 — Path Traversal, permettant potentiellement de lire des fichiers en dehors du répertoire web. SearchSploit référence l'exploit `50383.sh`.
+
+**La version suffit-elle ?** Non. L'exploitation dépend aussi de la configuration :
+- Les fichiers ciblés ne doivent pas être protégés par `Require all denied`.
+- L'exécution de commandes à distance nécessite également l'activation de CGI sur les chemins concernés.
+
+La version indique donc une vulnérabilité potentielle, mais ne prouve pas qu'elle est exploitable.
+
+**Quel répertoire le serveur ne devait-il pas laisser atteindre ?**
+
+Le serveur ne devait pas permettre l'accès au fichier `/etc/passwd`, situé en dehors des répertoires autorisés du serveur web.
+
+**Pourquoi encoder un point en `%2e` ?**
+
+`%2e` est l'encodage URL du caractère `.`. Son utilisation dans `.%2e` permet de représenter `..` et d'exploiter une mauvaise gestion des chemins par Apache 2.4.49 pour remonter dans l'arborescence.
+
+**Quel lien avec « encoder n'est pas chiffrer » ?**
+
+L'encodage modifie la représentation d'un caractère sans le rendre secret. `%2e` représente simplement un point et peut être décodé facilement.
+
+### Conclusion
+
+- **Preuve :** la requête normale vers `/etc/passwd` retourne `404`, tandis que la requête utilisant `.%2e` permet de lire son contenu.
+- **Impact :** lecture non autorisée du fichier `/etc/passwd`, sans récupération de mots de passe en clair ni obtention d'un shell.
+- **Correction :** mettre à jour Apache vers une version maintenue et corrigée, et interdire l'accès aux fichiers situés hors des répertoires web autorisés.
+
+# Mission 4 : Extension : d'un vieux service à un shell
+
+Exploitation de la backdoor vsftpd
+
+**1. Quelle différence avec la mission 3 ?**
+
+- **Mission 3 (Apache) :** exploitation d'un Path Traversal permettant de lire `/etc/passwd`, sans contrôle du système.
+- **Mission 4 (vsftpd) :** exploitation d'une backdoor permettant d'exécuter des commandes avec les privilèges `root` dans le conteneur cible.
+
+**2. Que permet ce nouvel accès ?**
+
+Un shell root permet potentiellement de lire, modifier ou supprimer des fichiers, d'exécuter des programmes et de manipuler des processus dans le conteneur.
+
+`uid=0(root)` confirme les privilèges root dans le conteneur, pas sur Kali ni sur Windows.
+
+**3. Quelle protection empêcherait l'exploitation ?**
+
+Remplacer la version compromise de vsftpd 2.3.4 par une version fiable et maintenue, sans backdoor. Restreindre également l'accès au port FTP (21/TCP) aux machines autorisées.
