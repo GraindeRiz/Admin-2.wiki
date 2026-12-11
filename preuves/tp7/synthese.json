@@ -1,0 +1,211 @@
+{
+  "sha256": "3ef7a9011bcc2901080d3800d52fd5bb5cbcc1aeb8b5943bed3810868400aa58",
+  "tcp_packets": 2011,
+  "syn_probes": 1994,
+  "reply_packets": 17,
+  "distinct_ports": 1000,
+  "probe_duration_seconds": 5.141571,
+  "capture_duration_seconds": 23.085343,
+  "first_packet": {
+    "frame": 1,
+    "timestamp": 1278275056.27487,
+    "source": "172.16.0.8",
+    "destination": "64.13.134.52",
+    "sport": 36050,
+    "dport": 443,
+    "flags": 2,
+    "payload_bytes": 0
+  },
+  "last_probe_frame": 2005,
+  "syn_ack_packets": 12,
+  "rst_packets": 5,
+  "ports_with_syn_ack": [
+    22,
+    53,
+    80
+  ],
+  "ports_with_rst": [
+    25,
+    70,
+    113,
+    31337
+  ],
+  "ports_without_visible_reply": 993,
+  "probe_count_distribution": {
+    "1": 6,
+    "2": 994
+  },
+  "application_payload_bytes": 0,
+  "responses": [
+    {
+      "frame": 11,
+      "timestamp": 1278275056.338667,
+      "source": "64.13.134.52",
+      "destination": "172.16.0.8",
+      "sport": 53,
+      "dport": 36050,
+      "flags": 18,
+      "payload_bytes": 0
+    },
+    {
+      "frame": 14,
+      "timestamp": 1278275056.401702,
+      "source": "64.13.134.52",
+      "destination": "172.16.0.8",
+      "sport": 113,
+      "dport": 36050,
+      "flags": 20,
+      "payload_bytes": 0
+    },
+    {
+      "frame": 17,
+      "timestamp": 1278275056.464845,
+      "source": "64.13.134.52",
+      "destination": "172.16.0.8",
+      "sport": 80,
+      "dport": 36050,
+      "flags": 18,
+      "payload_bytes": 0
+    },
+    {
+      "frame": 46,
+      "timestamp": 1278275057.740531,
+      "source": "64.13.134.52",
+      "destination": "172.16.0.8",
+      "sport": 22,
+      "dport": 36050,
+      "flags": 18,
+      "payload_bytes": 0
+    },
+    {
+      "frame": 47,
+      "timestamp": 1278275057.740769,
+      "source": "64.13.134.52",
+      "destination": "172.16.0.8",
+      "sport": 25,
+      "dport": 36050,
+      "flags": 20,
+      "payload_bytes": 0
+    },
+    {
+      "frame": 118,
+      "timestamp": 1278275058.093377,
+      "source": "64.13.134.52",
+      "destination": "172.16.0.8",
+      "sport": 31337,
+      "dport": 36050,
+      "flags": 20,
+      "payload_bytes": 0
+    },
+    {
+      "frame": 529,
+      "timestamp": 1278275059.338245,
+      "source": "64.13.134.52",
+      "destination": "172.16.0.8",
+      "sport": 53,
+      "dport": 36050,
+      "flags": 18,
+      "payload_bytes": 0
+    },
+    {
+      "frame": 571,
+      "timestamp": 1278275059.407001,
+      "source": "64.13.134.52",
+      "destination": "172.16.0.8",
+      "sport": 113,
+      "dport": 36061,
+      "flags": 20,
+      "payload_bytes": 0
+    },
+    {
+      "frame": 632,
+      "timestamp": 1278275059.462133,
+      "source": "64.13.134.52",
+      "destination": "172.16.0.8",
+      "sport": 80,
+      "dport": 36050,
+      "flags": 18,
+      "payload_bytes": 0
+    },
+    {
+      "frame": 1233,
+      "timestamp": 1278275060.352856,
+      "source": "64.13.134.52",
+      "destination": "172.16.0.8",
+      "sport": 70,
+      "dport": 36050,
+      "flags": 20,
+      "payload_bytes": 0
+    },
+    {
+      "frame": 1963,
+      "timestamp": 1278275061.338288,
+      "source": "64.13.134.52",
+      "destination": "172.16.0.8",
+      "sport": 22,
+      "dport": 36050,
+      "flags": 18,
+      "payload_bytes": 0
+    },
+    {
+      "frame": 2006,
+      "timestamp": 1278275065.34655,
+      "source": "64.13.134.52",
+      "destination": "172.16.0.8",
+      "sport": 53,
+      "dport": 36050,
+      "flags": 18,
+      "payload_bytes": 0
+    },
+    {
+      "frame": 2007,
+      "timestamp": 1278275065.662801,
+      "source": "64.13.134.52",
+      "destination": "172.16.0.8",
+      "sport": 80,
+      "dport": 36050,
+      "flags": 18,
+      "payload_bytes": 0
+    },
+    {
+      "frame": 2008,
+      "timestamp": 1278275067.33906,
+      "source": "64.13.134.52",
+      "destination": "172.16.0.8",
+      "sport": 22,
+      "dport": 36050,
+      "flags": 18,
+      "payload_bytes": 0
+    },
+    {
+      "frame": 2009,
+      "timestamp": 1278275077.368085,
+      "source": "64.13.134.52",
+      "destination": "172.16.0.8",
+      "sport": 53,
+      "dport": 36050,
+      "flags": 18,
+      "payload_bytes": 0
+    },
+    {
+      "frame": 2010,
+      "timestamp": 1278275077.67605,
+      "source": "64.13.134.52",
+      "destination": "172.16.0.8",
+      "sport": 80,
+      "dport": 36050,
+      "flags": 18,
+      "payload_bytes": 0
+    },
+    {
+      "frame": 2011,
+      "timestamp": 1278275079.360213,
+      "source": "64.13.134.52",
+      "destination": "172.16.0.8",
+      "sport": 22,
+      "dport": 36050,
+      "flags": 18,
+      "payload_bytes": 0
+    }
+  ]
+}
